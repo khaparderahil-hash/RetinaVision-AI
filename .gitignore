@@ -1,0 +1,57 @@
+# ── Python ──────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual Environments ────────────────────────────────
+venv/
+env/
+.env/
+.venv/
+conda-env/
+
+# ── IDE / Editors ───────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+
+# ── OS Files ────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ── Data & Models (Large Files) ─────────────────────────
+# Keep the directory structure but ignore heavy binaries
+Data/
+models/*.onnx
+models/*.onnx.data
+models/*.pt
+models/*.pth
+models/*.npy
+!models/.gitkeep
+
+# ── Jupyter / Kaggle Notebooks (optional) ───────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Streamlit ───────────────────────────────────────────
+.streamlit/
+
+# ── Logs & temp ─────────────────────────────────────────
+*.log
+*.tmp
+*.bak
+
+# ── Environment Variables ───────────────────────────────
+.env
+.env.local

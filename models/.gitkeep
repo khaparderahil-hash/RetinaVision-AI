@@ -1,0 +1,4 @@
+# This directory stores trained model files.
+# Place the following files here after training:
+#   - dr_model.onnx           (EfficientNet-B0 ONNX export)
+#   - classifier_weights.npy  (Final classifier layer weights for Grad-CAM)
